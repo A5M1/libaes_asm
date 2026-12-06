@@ -10,8 +10,8 @@ https://xcn.abby0666.xyz/abgslv2.htm
 #ifndef AES_H
 #define AES_H
 
-#include <stdint.h>
-#include <stddef.h>
+typedef unsigned char uint8_t;
+typedef unsigned long long size_t;
 
 #define AES_BLOCKLEN 16
 #define AES_KEYLEN   16
