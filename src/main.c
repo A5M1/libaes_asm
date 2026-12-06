@@ -10,7 +10,8 @@ https://xcn.abby0666.xyz/abgslv2.htm
 #include <stdio.h>
 #include <stdint.h>
 #include <string.h>
-#include "aes.h"
+#include "..\include\aes.h"
+
 
 int main() {
 	uint8_t key[16]={
